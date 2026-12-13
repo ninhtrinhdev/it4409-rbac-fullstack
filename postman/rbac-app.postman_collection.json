@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "dbb058c2-9b99-4e31-bdb9-d8c90ea617c3",
     "name": "Fullstack RBAC - T01-T24",
-    "description": "T01-T24 theo đề Ex3. Chạy các request trong folder Setup trước khi chạy các test. Dữ liệu đăng nhập khớp seed demo hiện tại.",
+    "description": "T01-T24 theo đề Ex3. Chạy các request trong folder Setup trước khi chạy các test. Dữ liệu đăng nhập khớp seed hiện tại.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "auth": {
@@ -39,7 +39,7 @@
     },
     {
       "key": "managerEmail",
-      "value": "user.manager@example.invalid"
+      "value": "khanh.hd235117@sis.hust.edu.vn"
     },
     {
       "key": "managerPassword",
@@ -47,7 +47,7 @@
     },
     {
       "key": "auditorEmail",
-      "value": "auditor@example.invalid"
+      "value": "quan.nh235198@sis.hust.edu.vn"
     },
     {
       "key": "auditorPassword",
@@ -55,7 +55,7 @@
     },
     {
       "key": "memberEmail",
-      "value": "member@example.invalid"
+      "value": "hoang.np2416209@sis.hust.edu.vn"
     },
     {
       "key": "memberPassword",
