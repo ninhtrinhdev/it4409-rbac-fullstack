@@ -3,3 +3,6 @@ node_modules/
 docs/
 .vercel
 TODO.md
+
+.vercel
+.env*

@@ -1,12 +1,11 @@
 // Điểm vào serverless trên Vercel: kết nối MongoDB một lần rồi chuyển request cho Express
-const mongoose = require("../backend/node_modules/mongoose");
 const app = require("../backend/server");
 
 let connecting;
 
 module.exports = async (req, res) => {
   try {
-    connecting ||= mongoose.connect(process.env.MONGODB_URI, { serverSelectionTimeoutMS: 8000 });
+    connecting ||= app.connectDB();
     await connecting;
   } catch (err) {
     connecting = undefined;

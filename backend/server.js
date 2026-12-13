@@ -62,4 +62,5 @@ async function start() {
 
 if (require.main === module) start();
 
+app.connectDB = () => mongoose.connect(process.env.MONGODB_URI, { serverSelectionTimeoutMS: 8000 });
 module.exports = app;

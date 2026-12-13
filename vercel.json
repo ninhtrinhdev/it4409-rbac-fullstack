@@ -1,5 +1,5 @@
 {
-  "installCommand": "npm ci --prefix backend",
+  "framework": null,
   "buildCommand": "",
   "outputDirectory": "frontend",
   "rewrites": [{ "source": "/api/:path*", "destination": "/api" }]
