@@ -45,8 +45,8 @@ const ROLES = [
 
 const USERS = [
   {
-    email: "20230055@sis.hust.edu.vn",
-    fullName: "Sinh viên 20230055 - cập nhật họ tên",
+    email: "ninh.tn230055@sis.hust.edu.vn",
+    fullName: "Trịnh Ngọc Ninh",
     phone: null,
     password: "Admin@2026",
     roles: ["super-admin", "report-viewer"],
